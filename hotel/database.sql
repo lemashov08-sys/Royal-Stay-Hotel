@@ -1,0 +1,15 @@
+CREATE DATABASE hotel_db;
+
+USE hotel_db;
+
+CREATE TABLE users (
+id INT AUTO_INCREMENT PRIMARY KEY,
+login VARCHAR(50) UNIQUE,
+password VARCHAR(255)
+);
+
+CREATE TABLE bookings (
+id INT AUTO_INCREMENT PRIMARY KEY,
+user_login VARCHAR(50),
+room_name VARCHAR(100)
+);
